@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152823">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="2026년 12월 13일 일요일 저녁 6시, 서촌 Bar Cham에서 함께하는 송년회에 초대합니다.">
+  <title>2026 송년회 초대장 · Bar Cham</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="invitation.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="#invitation">2026 송년회</a>
+    <a class="nav-link" href="#directions">오시는 길</a>
+  </header>
+
+  <main id="invitation">
+    <section class="opening" aria-label="2026 송년회 초대장">
+      <div class="theater" aria-hidden="true">
+        <div class="winter"></div>
+        <div class="performers" hidden>
+          <div class="animal horse">
+            <img src="assets/horse.webp" alt="" width="1000" height="535" fetchpriority="high">
+            <img src="assets/horse-walk-1.webp" alt="" hidden>
+            <img src="assets/horse-walk-2.webp" alt="" hidden>
+            <img src="assets/horse-walk-3.webp" alt="" hidden>
+            <img src="assets/horse-walk-4.webp" alt="" hidden>
+          </div>
+          <div class="animal ram">
+            <img src="assets/ram.webp" alt="" width="746" height="538" fetchpriority="high">
+            <img src="assets/ram-walk-1.webp" alt="" hidden>
+            <img src="assets/ram-walk-2.webp" alt="" hidden>
+            <img src="assets/ram-walk-3.webp" alt="" hidden>
+            <img src="assets/ram-walk-4.webp" alt="" hidden>
+          </div>
+          <div class="baton"></div>
+        </div>
+        <div class="gallop" hidden>
+          <img src="assets/ram-gallop-1.webp" alt="" width="470" height="656">
+          <img src="assets/ram-gallop-2.webp" alt="" width="470" height="656" hidden>
+          <img src="assets/ram-gallop-3.webp" alt="" width="470" height="656" hidden>
+          <img src="assets/ram-gallop-4.webp" alt="" width="470" height="656" hidden>
+          <div class="baton"></div>
+        </div>
+        <div class="snow"></div>
+      </div>
+
+      <div class="intro-actions" hidden>
+        <button class="quiet-button" id="pause" type="button">일시 정지</button>
+        <button class="quiet-button skip-button" id="skip" type="button">초대장 바로 보기</button>
+      </div>
+
+      <article class="letter" aria-labelledby="letter-title">
+        <div class="letter-content">
+          <p class="kicker">2026 송년회 초대장</p>
+          <h1 id="letter-title" tabindex="-1">한 해의 끝,<br><em>새해의 시작</em></h1>
+          <div class="date-line">
+            <time datetime="2026-12-13T18:00:00+09:00">2026년 12월 13일 일요일 <span>저녁 6시</span></time>
+            <span class="venue">Bar Cham</span>
+          </div>
+          <p class="invitation-copy">2026년 한 해가 끝나가는 지금 서로를 위한 따듯한 자리를 마련하려고 합니다. 부디 시간을 내주시어 함께 해주시길 바랍니다.</p>
+          <a class="button" href="#directions">오시는 길</a>
+        </div>
+      </article>
+    </section>
+
+    <div class="opening-controls">
+      <span class="years" aria-label="2026년에서 2027년으로">2026 <span aria-hidden="true"></span> 2027</span>
+      <button class="quiet-button replay-button" id="replay" type="button" hidden>
+        <span aria-hidden="true">↻</span> 오프닝 다시 보기
+      </button>
+    </div>
+
+    <section class="directions" id="directions" aria-labelledby="directions-title" tabindex="-1">
+      <div class="venue-copy">
+        <p class="kicker">서울 · 서촌</p>
+        <h2 id="directions-title">오시는 길</h2>
+        <p>전통과 현대가 어우러진 전통주 바, Bar Cham으로 특별히 모십니다.</p>
+      </div>
+      <div class="venue-details">
+        <h3>Bar Cham <span>바 참</span></h3>
+        <address>서울특별시 종로구 자하문로7길 34</address>
+        <p>지하철 3호선 경복궁역 2번 출구에서 도보 약 6분. 자하문로를 따라 북쪽으로 걸어 자하문로7길에서 왼쪽으로 들어오세요.</p>
+        <div class="map-links">
+          <a class="button" href="https://map.naver.com/p/search/Bar%20Cham%20%EC%9E%90%ED%95%98%EB%AC%B8%EB%A1%9C7%EA%B8%B8%2034">네이버 지도</a>
+          <a class="button button-outline" href="https://place.map.kakao.com/939585270">카카오맵</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
