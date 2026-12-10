@@ -13,8 +13,14 @@
 <body>
   <header class="masthead">
     <a class="wordmark" href="#invitation">2026 송년회</a>
-    <a class="nav-link" href="#directions">오시는 길</a>
+    <div class="masthead-actions">
+      <button class="carol-toggle" id="carol-toggle" type="button" aria-label="배경 캐럴 징글 벨" aria-pressed="false" title="징글 벨" hidden>
+        <span aria-hidden="true">♪</span><span id="carol-label">캐럴 켜기</span>
+      </button>
+      <a class="nav-link" href="#directions">오시는 길</a>
+    </div>
   </header>
+  <audio id="carol" src="assets/jingle-bells.mp3" autoplay loop preload="none"></audio>
 
   <main id="invitation">
     <section class="opening" aria-label="2026 송년회 초대장">

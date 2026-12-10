@@ -261,3 +261,41 @@ Promise.all(pictureAssets.map((picture) => picture.decode())).then(() => {
 }).catch(() => {
   if (state === "ready") revealLetter();
 });
+
+const carol = document.querySelector("#carol");
+const carolToggle = document.querySelector("#carol-toggle");
+const carolLabel = document.querySelector("#carol-label");
+let waitingForFirstPlay = true;
+
+function syncCarolButton() {
+  const playing = !carol.paused;
+  if (playing) waitingForFirstPlay = false;
+  carolToggle.setAttribute("aria-pressed", String(playing));
+  carolLabel.textContent = playing ? "캐럴 끄기" : "캐럴 켜기";
+}
+
+async function playCarol() {
+  if (carol.error) carol.load();
+  try {
+    await carol.play();
+  } catch (error) {
+    if (error.name === "AbortError" || error.name === "NotAllowedError") return;
+    carolLabel.textContent = "캐럴 다시 시도";
+  }
+}
+
+carol.addEventListener("play", syncCarolButton);
+carol.addEventListener("pause", syncCarolButton);
+carol.addEventListener("error", () => {
+  syncCarolButton();
+  carolLabel.textContent = "캐럴 다시 시도";
+});
+carolToggle.addEventListener("click", () => {
+  if (carol.paused) playCarol();
+  else carol.pause();
+});
+document.addEventListener("click", (event) => {
+  if (waitingForFirstPlay && !carolToggle.contains(event.target)) playCarol();
+});
+syncCarolButton();
+carolToggle.hidden = false;
