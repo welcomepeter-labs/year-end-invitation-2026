@@ -161,7 +161,7 @@ function revealLetter(focusTitle = false) {
   gallop.hidden = true;
   introActions.hidden = true;
   letter.hidden = false;
-  directions.hidden = false;
+  if (directions) directions.hidden = false;
   replay.hidden = !assetsReady;
   letter.classList.add("revealing");
   winter.style.removeProperty("--camera-scale");
@@ -188,7 +188,7 @@ function play() {
 function prepareIntro() {
   opening.classList.add("is-intro");
   letter.hidden = true;
-  directions.hidden = true;
+  if (directions) directions.hidden = true;
   replay.hidden = true;
   pause.hidden = !assetsReady;
   introActions.hidden = false;
@@ -247,7 +247,7 @@ new ResizeObserver(() => {
 }).observe(opening);
 
 const winterAsset = new Image();
-winterAsset.src = "assets/winter.webp";
+winterAsset.src = new URL("assets/winter.webp", document.currentScript.src);
 const pictureAssets = [winterAsset, ...horseFrames, ...ramFrames, ...gallopFrames];
 const directVisit = reducedMotion.matches || location.hash === "#directions";
 if (!directVisit) prepareIntro();

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152823">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="2026년 12월 18일 금요일 저녁 6시, 송년회에 초대합니다. 장소는 미정입니다.">
+  <meta property="og:title" content="2026 송년회 초대장 · 12월 18일">
+  <meta property="og:description" content="12월 18일 금요일 저녁 6시 · 장소 미정">
+  <title>2026 송년회 초대장 · 12월 18일</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../invitation.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="#invitation">2026 송년회</a>
+    <div class="masthead-actions">
+      <button class="carol-toggle" id="carol-toggle" type="button" aria-label="배경 캐럴 징글 벨" aria-pressed="false" title="징글 벨" hidden>
+        <span aria-hidden="true">♪</span><span id="carol-label">캐럴 켜기</span>
+      </button>
+    </div>
+  </header>
+  <audio id="carol" src="../assets/jingle-bells.mp3" autoplay loop preload="none"></audio>
+
+  <main id="invitation">
+    <section class="opening" aria-label="2026 송년회 초대장">
+      <div class="theater" aria-hidden="true">
+        <div class="winter"></div>
+        <div class="performers" hidden>
+          <div class="animal horse">
+            <img src="../assets/horse.webp" alt="" width="1000" height="535" fetchpriority="high">
+            <img src="../assets/horse-walk-1.webp" alt="" hidden>
+            <img src="../assets/horse-walk-2.webp" alt="" hidden>
+            <img src="../assets/horse-walk-3.webp" alt="" hidden>
+            <img src="../assets/horse-walk-4.webp" alt="" hidden>
+          </div>
+          <div class="animal ram">
+            <img src="../assets/ram.webp" alt="" width="746" height="538" fetchpriority="high">
+            <img src="../assets/ram-walk-1.webp" alt="" hidden>
+            <img src="../assets/ram-walk-2.webp" alt="" hidden>
+            <img src="../assets/ram-walk-3.webp" alt="" hidden>
+            <img src="../assets/ram-walk-4.webp" alt="" hidden>
+          </div>
+          <div class="baton"></div>
+        </div>
+        <div class="gallop" hidden>
+          <img src="../assets/ram-gallop-1.webp" alt="" width="470" height="656">
+          <img src="../assets/ram-gallop-2.webp" alt="" width="470" height="656" hidden>
+          <img src="../assets/ram-gallop-3.webp" alt="" width="470" height="656" hidden>
+          <img src="../assets/ram-gallop-4.webp" alt="" width="470" height="656" hidden>
+          <div class="baton"></div>
+        </div>
+        <div class="snow"></div>
+      </div>
+
+      <div class="intro-actions" hidden>
+        <button class="quiet-button" id="pause" type="button">일시 정지</button>
+        <button class="quiet-button skip-button" id="skip" type="button">초대장 바로 보기</button>
+      </div>
+
+      <article class="letter" aria-labelledby="letter-title">
+        <div class="letter-content">
+          <p class="kicker">2026 송년회 초대장</p>
+          <h1 id="letter-title" tabindex="-1">한 해의 끝,<br><em>새해의 시작</em></h1>
+          <div class="date-line">
+            <time datetime="2026-12-18T18:00:00+09:00">2026년 12월 18일 금요일 <span>저녁 6시</span></time>
+            <span class="venue-pending">장소 미정</span>
+          </div>
+          <p class="invitation-copy">2026년 한 해가 끝나가는 지금 서로를 위한 따듯한 자리를 마련하려고 합니다. 부디 시간을 내주시어 함께 해주시길 바랍니다.</p>
+        </div>
+      </article>
+    </section>
+
+    <div class="opening-controls">
+      <span class="years" aria-label="2026년에서 2027년으로">2026 <span aria-hidden="true"></span> 2027</span>
+      <button class="quiet-button replay-button" id="replay" type="button" hidden>
+        <span aria-hidden="true">↻</span> 오프닝 다시 보기
+      </button>
+    </div>
+  </main>
+</body>
+</html>
